@@ -1,11 +1,11 @@
 interactive camera shots/operations
 
-NOTE: alt indicates 'fly' continuous animation; no-alt implies 'cut'
-NOTE: shift indicates shot 'to' the given value; no-shift implies shot 'by' given value
-NOTE: keyboard-driven shots have default values and durations and simple animation ease-in-out, etc.
-NOTE: action-based camera functions take custom and arbitrarily complex animation values (see animation theory)
-NOTE: index.html config options object can be set to allow 'overdubbing' of interactive camera shots onto incoming actions stream (config.record_stream: true; config.record_shots: true) This assumes also that config.e2e_test: false since interactive camera shots disrupt and invalidate e2e tests.
-NOTE: future camera will also have hand-tracking orchestration and guidance. In addition, a system of automated virtual cinematography based on dialogue, stage directions and interactivity is also planned for this system based on an early paper available on the i3Dmedia.org site - 'virtual cinematography'.
+NOTE: alt indicates 'fly' continuous animation; no-alt implies 'cut'<br/>
+NOTE: shift indicates shot 'to' the given value; no-shift implies shot 'by' given value<br/>
+NOTE: keyboard-driven shots have default values and durations and simple animation ease-in-out, etc.<br/>
+NOTE: action-based camera functions take custom and arbitrarily complex animation values (see animation theory)<br/>
+NOTE: index.html config options object can be set to allow 'overdubbing' of interactive camera shots onto incoming actions stream (config.record_stream: true; config.record_shots: true) This assumes also that config.e2e_test: false since interactive camera shots disrupt and invalidate e2e tests.<br/>
+NOTE: future camera will also have hand-tracking orchestration and guidance. In addition, a system of automated virtual cinematography based on dialogue, stage directions and interactivity is also planned for this system based on an early paper available on the i3Dmedia.org site - 'virtual cinematography'.<br/><br/>
 shot/operation	2D	3D
 zoom-in	z/Z	a/A
 zoom-out	x/X	s/S
