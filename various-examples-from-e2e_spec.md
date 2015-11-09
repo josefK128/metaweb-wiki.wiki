@@ -978,5 +978,7 @@ test89
 change base URL-component from 'base-skycube:no-anim' to 'videocam:'. This queries for permission to enable the device camera and sets the stage for further augmented reality composition.
 
 
-"*** e2e urls test: 89 tests  0 failures ***",
-"*** e2e shot test: 89 tests 0 failures ***",
+```
+*** e2e urls test: 89 tests  0 failures ***
+*** e2e shot test: 89 tests 0 failures ***
+```
