@@ -2,7 +2,8 @@
 
 heads-up UI (top z-index layer, left edge of viewport)
 
-* NOTE: the scenes here are development-test, not artistic production
+* NOTE: the scenes here are for development and test, not an artistic production
+
 
 | UI label                  | function                | value                                         |                                                   
 | ------------------------- | ----------------------- | --------------------------------------------  |
