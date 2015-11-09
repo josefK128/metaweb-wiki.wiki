@@ -4,21 +4,32 @@ scene-template:scene-model/i3d-template:i3d-model/i2d-template:i2d-model/base-te
 A second form of URL also exists which shows only those layers of the performance that have changes, the 'delta-URL' which shows in the address bar.
 
 As an example, the opening url is given in the config object in index.html: 
-config.initial_url: '/metaweb:/i3d-empty:/i2d-reflect:/empty:/ui-msgbg:/shot-fixed:',
+config.initial_url: 
+```
+'/metaweb:/i3d-empty:/i2d-reflect:/empty:/ui-msgbg:/shot-fixed:'
+```
  
+
 Then the first e2e action is:
+```
 {"t":"camera3d","f":"panflyTo","a":{"r":-0.7854,"d":3}}
+```
 This action is executed by the mw-narrative-component as camera3d.panflyTo({"r":-0.7854,"d":3}).
 
 The corresponding absolute URL is:
+```
 "/metaweb:/i3d-empty:/i2d-reflect:/empty:/ui-msgbg:/shot-anim:scope0"
+```
 
 The delta-URL shows that only the shot has changed:
+```
 "//////shot-anim:scope0"
+```
 
 Finally the dynamic JSON-shot model is: 
+```
 {"delta":{"timeline":{"p":{"paused":true,"repeat":0},"actors":{"i3d: camera : rotation":[{"dur":3,"p":{"y":-0.7854,"immediateRender":false}}]}}}},
-
+```
 
 
 Currently the scene-template is simply the name of a scene - and all scenes are specified in the config object of index.html. The scene is defined by the i3d, i2d, base and ui template:model pairs. Currently the scene model is
