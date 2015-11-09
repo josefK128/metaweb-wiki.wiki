@@ -969,14 +969,16 @@ test88
 ```
 
 
+
 test89
 ```
 {"t":"narrative","f":"change_state","a":"////videocam://shot-fixed:"},
 "/payments:/i3d-simple:phong_head_sphere_kfb/i2d-scene:mf2d0/videocam:/ui-msgbg:/shot-fixed:",
 "////videocam://shot-fixed:",
 {},
-change base URL-component from 'base-skycube:no-anim' to 'videocam:'. This queries for permission to enable the device camera and sets the stage for further augmented reality composition.
-```<br/>
+```
+change base URL-component from 'base-skycube:no-anim' to 'videocam:'. This queries for permission to enable the device camera and sets the stage for further augmented reality composition.<br/>
+
 
 ```
 *** e2e urls test: 89 tests  0 failures ***
