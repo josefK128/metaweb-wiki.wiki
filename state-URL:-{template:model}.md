@@ -14,7 +14,10 @@ Then the first e2e action is:
 ```
 {"t":"camera3d","f":"panflyTo","a":{"r":-0.7854,"d":3}}
 ```
-This action is executed by the mw-narrative-component as camera3d.panflyTo({"r":-0.7854,"d":3}).
+This action is executed by the mw-narrative-component as:
+```
+camera3d.panflyTo({"r":-0.7854,"d":3}).
+```
 
 The corresponding absolute URL is:
 ```
