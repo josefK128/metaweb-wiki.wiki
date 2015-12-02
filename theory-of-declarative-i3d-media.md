@@ -34,7 +34,7 @@ An example of an i3d template is 'i3d-scene.svg' shown below:
 </script>
 ```
 
-One i3D type is metaforms which is parsed recursively and built by declarative angularjs svg-templates (and underlying procedural angularjs directives) to construct any i3d scenebranch of any complexity. Some simple examples will be examined in detail in the close e2e-test description to follow in another section. 
+One i3D type is metaforms which is parsed recursively and built by declarative angularjs svg-templates (and underlying procedural angularjs directives) to construct any i3d scenebranch of any complexity. Some simple examples will be examined in detail in the detailed e2e-test description to follow in another section. 
 
 There is a lot to explain regarding the recursive metaforms constructions done using the svg-templates and JSON models, and the angularjs directives and their pre-link and post-link compilation of template and model in the DOM, and correspondingly in the three.js procedural scene-tree code. For now I will refer to source code until I can get time to write the deep and detailed explanation of the full declarative methodology.
 
