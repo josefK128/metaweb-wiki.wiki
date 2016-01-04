@@ -1,4 +1,4 @@
-The state of the application is exactly represented in the URL, and every change in the application is reflected in a new URL. The URL is html5 format and its local address is made up of six tuples of template:model pairs expressing the state of the view - the abstract form of the absolute application URL is the following:
+The state of the application is exactly represented in the URL, and every change in the application is reflected in a new URL. The URL is html5 format and its local address is made up of six tuples of template:model pairs expressing the state of the view. the abstract form of the absolute application URL is the following:
 scene-template:scene-model/i3d-template:i3d-model/i2d-template:i2d-model/base-template:base-model/ui-template:base-model/shot-template:shot-model.
 
 A second form of URL also exists which shows only those layers of the performance that have changes, the 'delta-URL' which shows in the address bar.
